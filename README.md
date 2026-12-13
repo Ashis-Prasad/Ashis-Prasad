@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Full-Stack Web Development Projects.<br><br>👯 I’m looking to collaborate on Open-Source Projects, Web Development, and Innovative Tech Projects.<br><br>🤝 I’m looking for help with Backend Development, System Design, and Problem Solving.<br><br>🌱 I’m currently learning Node.js, Express.js, MongoDB, SQL, React, C++ and Data Structures & Algorithms.<br><br>💬 Ask me about HTML, CSS, JavaScript, and Web Development.<br><br>⚡ Fun fact: I love turning creative ideas into practical solutions and believe there's always a smarter way to solve a problem! 🚀
+🔭 I’m currently working on Full-Stack Web Development Projects.<br><br>👯 I’m looking to collaborate on Open-Source Projects, Web Development, and Innovative Tech Projects.<br><br>🤝 I’m looking for help with Backend Development, System Design, and Problem Solving.<br><br>🌱 I’m currently learning React, C++ and Data Structures & Algorithms.<br><br>💬 Ask me about HTML, CSS, JavaScript,Node.js, Express.js, MongoDB, SQL and Web Development.<br><br>⚡ Fun fact: I love turning creative ideas into practical solutions and believe there's always a smarter way to solve a problem! 🚀
 
 
 ## 🌐 Socials:
